@@ -1,0 +1,22 @@
+body{
+    background: linear-gradient(135deg,#cf9aff,#95c0ff);
+    padding-top: 4%;
+    padding-left: 10%;
+
+}
+.card-title {
+    color:brown;
+}
+#btn{
+    background-color: gold;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    height: 35px;
+   
+   
+}
+.card-body i{
+    margin-left: 370px;
+}
